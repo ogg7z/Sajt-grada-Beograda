@@ -1,0 +1,41 @@
+TEST SCENARIJI – EVIDENCIJA ŠKOLSKE OPREME
+
+1. Test dodavanja nove školske opreme (Pozitivan test)
+
+Otvoriti aplikaciju.
+
+Izabrati opciju „Dodaj opremu“.
+
+Uneti naziv: Projektor.
+
+Uneti količinu: 5.
+
+Uneti lokaciju: Učionica 12.
+
+Kliknuti na dugme „Sačuvaj“.
+
+Očekivani rezultat: Oprema je uspešno dodata i prikazana na listi opreme. Podaci su sačuvani u SQL bazi.
+
+2. Test dodavanja opreme bez naziva (Negativan test)
+
+Otvoriti opciju „Dodaj opremu“.
+
+Ostaviti polje za naziv prazno.
+
+Uneti količinu: 3.
+
+Kliknuti na dugme „Sačuvaj“.
+
+Očekivani rezultat: Sistem prikazuje upozorenje da naziv opreme mora biti unet. Oprema se ne dodaje u bazu.
+
+3. Test brisanja postojeće opreme (Pozitivan test)
+
+Otvoriti listu školske opreme.
+
+Pronaći stavku „Projektor“.
+
+Kliknuti na opciju „Obriši“.
+
+Potvrditi brisanje.
+
+Očekivani rezultat: Izabrana oprema je uspešno obrisana i više se ne prikazuje na listi. Promena je potvrđena u SQL bazi.
